@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Videos | A. R. Thiele</title>
+    <link rel="icon" href="./images/favicon.ico" type="image/x-icon">
+    <link rel="icon" href="./images/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div id="spacer"></div>
+        <div id="banner">
+            <h1>A.R.Thiele</h1>
+        </div>
+        <nav id="navbar">
+            <ul id="menu">
+                <li><a href="index.html">Home</a></li>
+                <li>
+                    <a>Artwork</a>
+                    <ul>
+                        <li><a href="photoshop.html">Photoshop</a></li>
+                        <li><a href="gimp.html">GIMP</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a>Extras</a>
+                    <ul>
+                        <li><a href="#">Videos</a></li>
+                        <li><a href="dnd.html">Dungeons & Dragons</a></li>
+                        <li><a href="attribution.html">Attribution</a></li>
+                    </ul>
+                </li>
+                <li class="float-right"><input type="button" id="dark-button" value="Light Mode"
+                        onclick="darkMode(), change()"></input>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <div class="center">
+            <h2>Videos</h2>
+        </div>
+        <div class="center">
+            <video controls>
+                <source src="./videos/promo.webm" type="video/webm">
+                <source src="./videos/promo.mp4" type="video/mp4">
+                <track kind="captions" src="./videos/captions.vtt" label="On">
+                <p>Your browser does not support this video. <a href="./videos/promo.mp4"
+                        download="./videos/promo.mp4">Click here</a> to download the video instead.
+                </p>
+            </video>
+        </div>
+        <article>
+            <h3><em>Commercial</em></h3>
+            <p>This was a commercial I edited with Avid while taking a film editing class a while back. There were some
+                requirements and limitations with what I could do, so I opted for a '90s infomercial vibe with my
+                edit.</p>
+        </article>
+        <br>
+        <hr>
+        <br>
+        <br>
+        <div class="center">
+            <video controls>
+                <source src="./videos/dogs.webm" type="video/webm">
+                <source src="./videos/dogs.mp4" type="video/mp4">
+                <p>Your browser does not support this video. <a href="./videos/dogs.mp4"
+                        download="./videos/dogs.mp4">Click here</a> to download the video instead.
+                </p>
+            </video>
+        </div>
+        <article>
+            <h3><em>Dogs</em></h3>
+            <p>This is a short video I filmed of my dogs in 2015. The stars are Roxie (first dog) and Maverick (second
+                dog). I don't recall what camera I used, but it was edited with Adobe Premiere. I didn't record audio.
+            </p>
+        </article>
+        <hr class="invis">
+    </main>
+
+    <footer>
+        <span>
+            <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="license"
+                title="CC BY-NC-SA 4.0">CC BY-NC-SA</a> (ɔ) 2024 - <span id="year"></span>
+            A. R. Thiele. Some rights reserved.
+        </span>
+    </footer>
+
+    <script src="jquery-1.11.0.min.js"></script>
+    <script src="script.js"></script>
+    <script src="/nav.js"></script>
+
+</body>
+
+</html>

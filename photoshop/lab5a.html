@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab 5 | A. R. Thiele</title>
+    <link rel="icon" href="../images/favicon.ico" type="image/x-icon">
+    <link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+
+    <header>
+        <div id="spacer"></div>
+        <div id="banner">
+            <h1>A.R.Thiele</h1>
+        </div>
+        <nav id="navbar">
+            <ul id="menu">
+                <li><a href="../index.html">Home</a></li>
+                <li>
+                    <a>Artwork</a>
+                    <ul>
+                        <li><a href="../photoshop.html">Photoshop</a></li>
+                        <li><a href="../gimp.html">GIMP</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a>Extras</a>
+                    <ul>
+                        <li><a href="../videos.html">Videos</a></li>
+                        <li><a href="../dnd.html">Dungeons & Dragons</a></li>
+                        <li><a href="../attribution.html">Attribution</a></li>
+                    </ul>
+                </li>
+                <li class="float-right"><input type="button" id="dark-button" value="Light Mode"
+                        onclick="darkMode(), change()"></input>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <div class="center">
+            <h2>Lab 5</h2>
+            <img style="max-width: 85vw; max-height: 85vh; cursor: pointer;" src="../images/photoshop/lab5a.jpg"
+                alt="space pirate queen Emeraldas movie poster, pirate woman in space" id="imageChange"
+                onclick="changeImage()">
+            <br><span class="gray"><small>Click the image to see a before and after.</small></span>
+        </div>
+        <article>
+            <h3><em>Space Pirate Queen Emeraldas</em></h3>
+            <h4>Movie Poster</h4>
+            <p>The assignment for this lab was to make a poster, with the minimum requirements of one photo, two vector
+                shapes, and two text blocks.
+                The specific requirements were that it needed to be in a standard poster aspect ratio at 72 px/in, one
+                text block with a style, one text block on a curved path, three filters on an object, and one smart
+                filter.
+                <br>Exact details on how I applied everything is in the <a href="#details">Detailed Steps</a>
+                section.
+            </p>
+            <p>After coming across the space pirate woman painting while searching for images I decided to go with a
+                movie poster, with a standard movie poster aspect ratio of 1.5:1 (40 x 27 in). The painting reminded me
+                of the manga series <em>Queen Emeraldas</em>, with Emeraldas wielding the infamous Cosmo Dragoon gun, so
+                I chose to do a live-action adaptation of the manga, produced in the 1980s to fit with the style of the
+                painting, which was a popular style for movie posters at that time.</p>
+            <p>I took heavy inspiration from the movie poster for <a href="../images/reference/flash-gordon-poster.jpg"
+                    target="_blank"><em>Flash Gordon</em></a>, following a similar aesthetic
+                with the colors and layout, particularly with the border. I also took inspiration from <a
+                    href="../images/reference/conan-the-barbarian-poster.jpg" target="_blank"><em>Conan the
+                        Barbarian</em></a> for the general look.</p>
+            <p>I chose orange and red for the border as that's the secondary color palette of the painting, with the
+                woman's red hair and cape contrasted against the primary color palette of the blues of outer space
+                behind her. It goes top-to-bottom from orange to red as orange pops more and the viewer's eye is drawn
+                to the orange first, and it mimics the direction of the woman's colors, with brighter orange hair
+                flowing down towards a darker red cape.</p>
+            <p>I went with an angled protrusion at the top of the border not just to do something similar to <em>Flash
+                    Gordon</em> and make the image more visually appealing, but to also add space for the "Space Pirate"
+                text, as well as to mimic the shape common on <a href="../images/reference/golden-axe-cover.jpg"
+                    target="_blank">Sega Genesis game box art</a>. I also needed two vector shapes per the
+                assignment's requirements.</p>
+            <p>For the font style of "Queen Emeraldas" I chose a font called "Boldness Race" as that was the most
+                similar font I could find to the one used on the <a href="../images/reference/queen-emeraldas-cover.jpg"
+                    target="_blank">English manga covers</a>.</p>
+            <p>The metallic font style is directly inspired by the original <a
+                    href="../images/reference/transformers-title.jpg" target="_blank"><em>Transformers</em></a> font,
+                but more broadly inspired by other metallic fonts prevalent in the '80s (such as the <a
+                    href="../images/reference/heavy-metal-magazine.jpg" target="_blank"><em>Heavy Metal</em></a>
+                magazine or <a href="../images/reference/metallica-ride-the-lightning-cover.jpg"
+                    target="_blank">Metallica's <em>Ride the Lightning</em></a>). This is where I used most of the
+                styles and filters.</p>
+            <p>The neon cursive font style doesn't have a direct inspiration, but is another visual cliche of the '80s
+                (such as with <a href="../images/reference/road-house-poster.jpg" target="_blank"><em>Road
+                        House</em></a>). I made it orange to match the border and to draw attention to it first, and
+                placed it on a curved path since it didn't make sense to place a curve on any other text in the
+                composition. The curve also "pushes" downwards, further drawing the viewer's eye top-to-bottom, and
+                matches similarly to the curvature of the planet.</p>
+            <p>Instead of placing the title at the bottom, like with <em>Flash Gordon</em> and <em>Conan the
+                    Barbarian</em>, I placed the title at the top of the poster; to frame it within the planet, not
+                leave excess negative space, and to pull the viewer's eye from the top to the bottom. It also helped the
+                airbrush effect of the metallic and neon text to look more natural.</p>
+            <p>For the visuals of the credits I just replicated a similar style to the <em>Flash Gordon</em> poster.
+                <br>For the name choices: I chose 20th Century Fox because they distributed <em>Star Wars</em> and
+                <em>Conan the Barbarian</em>; Dino De Laurentiis because he produced <em>Flash Gordon</em> and <em>Conan
+                    the Barbarian</em>, as well as <em>Barbarella</em>; John Boorman because he directed
+                <em>Zardoz</em>; David Odell because he wrote <em>Masters of the Universe</em> and <em>Supergirl</em>;
+                Richard Edlund because he did the effects for <em>Star Wars</em> and <em>Masters of the Universe</em>;
+                and Buzz Fetishans because he co-produced <em>Conan the Barbarian</em> with Dino De Laurentiis. Ennio
+                Morricone is most well known for composing spaghetti western scores like <em>The Good, the Bad, and the
+                    Ugly</em>, but I chose him because he also did the score for <em>Red Sonja</em>. I chose Kim
+                Basinger for the role of <a href="../images/reference/emeraldas.jpg" target="_blank">Emeraldas</a>
+                because that's who the woman in the painting looks like to me, and she was popular in the '80s. I
+                chose Danny DeVito because there was objectively no other choice for the role of Emeraldas' stocky
+                husband <a href="../images/reference/tochiro.jpg" target="_blank">Tochiro</a>. I chose Sean Astin for
+                the role of the young stowaway <a href="../images/reference/hiroshi.jpg" target="_blank">Hiroshi</a>
+                because he was an iconic child actor of the '80s, starring in <em>The Goonies</em>. And I chose
+                Blythe Danner for the role of the immortal <a href="../images/reference/promethium.jpg"
+                    target="_blank">Queen Promethium</a> of the Machine Empire, because she was the lead in
+                <em>Futureworld</em>.
+            </p>
+        </article>
+        <article>
+            <details>
+                <summary id="details">
+                    Detailed Steps
+                </summary>
+                <ol>
+                    <li>Open the original image file.</li>
+                    <li>In the bottom right Layers area, click the lock icon to the right of the "Background" woman
+                        thumbnail to unlock
+                        the layer.</li>
+                    <li>In the top bar: Image > Canvas Size</li>
+                    <li>Change units to inches. Change Width to 21.6 in and Height to 32 in (1555 x 2304 px).</li>
+                    <li>Click the new layer icon on the bottom right.</li>
+                    <li>In the top bar: Edit > Fill</li>
+                    <li>Change Contents to Background Color (white), and click OK.</li>
+                    <li>In the bottom right Layers area, click and drag the white layer below the woman layer.</li>
+                    <li>Press U for the Rectangle Tool and draw a rectangle in the canvas (1452 x 2192 px), keeping with
+                        the aspect ratio of the canvas (white layer).</li>
+                    <li>Press U for the Rectangle Tool and draw another rectangle in the canvas; vertically about 400 px
+                        from the top of the canvas to the heel of the woman's right foot, horizontally at the edges of
+                        the woman image.</li>
+                    <li>In the left toolbar right click the Object Rectangle Tool and select the Polygon Tool.</li>
+                    <li>In the top toolbar next to the hexagon # icon, set the number of sides to 5.</li>
+                    <li>In the top toolbar click the square icon (Path Operations) and click Combine Shapes.</li>
+                    <li>Draw a pentagon, holding Space to move and Ctrl to rotate, with two opposite points touching
+                        both the left and right edges of the smaller rectangle shape, a point touching the woman's
+                        corset, and a side about 150 px above the top of the smaller rectangle running parallel to that
+                        rectangle.</li>
+                    <li>In the left toolbar click the Foreground Color box.</li>
+                    <li>Change the # value to 700800 and click OK.</li>
+                    <li>In the left toolbar click the Background Color box.</li>
+                    <li>Change the # value to ffa200 and click OK.</li>
+                    <li>In the top toolbar click the Fill box and change it to No Color.</li>
+                    <li>In the top toolbar change the Stroke value to 15 px.</li>
+                    <li>In the top toolbar click the Stroke box and change it to Gradient.</li>
+                    <li>In the Stroke dropdown click Basics and click Foreground to Background (red to orange), then
+                        click and drag the red box (Color Stop) underneath the spectrum bar about a third of the way to
+                        the right.</li>
+                    <li>In the bottom right Layers area, click the woman layer, then click the layer mask icon on the
+                        bottom right.</li>
+                    <li>In the left toolbar right click the Lasso Tool and select the Polygonal Lasso Tool.</li>
+                    <li>Click to draw lines along the interior center of the red/orange border.</li>
+                    <li>Press D to reset the color palette back to black/white.</li>
+                    <li>Press B for the Brush Tool, and paint black on the outside and white on the inside of the
+                        red/orange border.</li>
+                    <li>In the bottom right Layers area, click the red/orange border layer, then click the layer mask
+                        icon on the bottom right.</li>
+                    <li>While on the layer mask, use the Brush Tool to paint black over the woman's boots so her boots
+                        are above the border, adjusting brush properties as necessary.</li>
+                    <li>Press T for the Type Tool and create a text box at the top of the canvas, with the left and
+                        right side parallel with the red/orange border.</li>
+                    <li>In the small box, change the font to "OCR A Extended" and size to 40 pt.</li>
+                    <li>In the top toolbar change the Alignment to Center.</li>
+                    <li>Type the tagline.</li>
+                    <li>Press T for the Type Tool and create a text box above the woman's head, with the left and right
+                        side parallel with the edge of the white border.</li>
+                    <li>Type <em>Queen</em>, and in the small box change the font to "Boldness Race" and size to 260 pt.
+                    </li>
+                    <li>Press T for the Type Tool and create a text box below the Queen text box, with the left and
+                        right side parallel with the edge of the white border.</li>
+                    <li>Type <em>Emeraldas</em>, and in the small box change the font to "Boldness Race" and size to 260
+                        pt.</li>
+                    <li>In the bottom right Layers area, right click the Queen text layer, then click Blending Options.
+                    </li>
+                    <li>On the left, click Gradient Overlay, then click the gradient spectrum to bring up the Gradient
+                        Editor.</li>
+                    <li>Create a total of 6 Color Stops at the bottom of the spectrum:</li>
+                    <ol>
+                        <li>Box 1: Color #e4dede, Location 15</li>
+                        <li>Box 2: Color #e52677, Location 26</li>
+                        <li>Box 3: Color #3e2634, Location 45</li>
+                        <li>Box 4: Color #e4dede, Location 48</li>
+                        <li>Box 5: Color #4f94b1, Location 70</li>
+                        <li>Box 6: Color #121816, Location 93</li>
+                    </ol>
+                    <li>Click New to create a custom preset, then click OK.</li>
+                    <li>On the left, click Stroke.</li>
+                    <li>Change the Size to 6 px, Position to Center, Blend Mode to Normal, and Color to #4f94b1.</li>
+                    <li>On the left, click Bevel & Emboss.</li>
+                    <li>In Structure, change the Style to Stroke Emboss, Technique to Chisel Hard, Depth to 150%, and
+                        Size to 6 px.</li>
+                    <li>In Shading, click the Gloss Contour box and select "Ring - Double", then check the Anti-aliased
+                        box.</li>
+                    <li>On the left, click Contour, and change the Range to 50%.</li>
+                    <li>On the left, click Inner Glow.</li>
+                    <li>Change the color to #e4dede, the Source to Edge, Choke to 0%, Size to 7 px, and Contour to
+                        "Sawtooth 1".</li>
+                    <li>On the left, click Outer Glow.</li>
+                    <li>Change the Color to #4f94b1, Size to 75 px, and uncheck the Anti-aliased box.</li>
+                    <li>In the top right, click OK to commit the styles.</li>
+                    <li>In the bottom right Layers area, right click the Emeraldas text layer, then click Blending
+                        Options.</li>
+                    <li>Apply the same Blending Options used on the Queen text layer to the Emeraldas text layer, using
+                        the
+                        custom preset to expedite the process.</li>
+                    <li>In the left toolbar right click the Object Rectangle Tool and select the Ellipse Tool.</li>
+                    <li>Draw a wide ellipse, with the left and right edges parallel with the red/orange border, the top
+                        edge touching the edge of the white border, and the bottom edge touching the top of the
+                        <em>Q</em> in <em>Queen</em>.
+                    </li>
+                    <li>Press T for the Type Tool and click on the edge of the ellipse and type <em>Space Pirate</em>.
+                    </li>
+                    <li>Hold Ctrl and drag the diamond node into the ellipse's interior to get the text from the outside
+                        to the inside, then click and drag the node around the ellipse to get the text at the bottom of
+                        the ellipse.
+                    </li>
+                    <li>In the small box, change the font to "Segoe Script", the size to 80 pt, and the color to
+                        #ffa200.</li>
+                    <li>Press V for the Move Tool and move the Space Pirate text layer up to give space between
+                        <em>Space Pirate</em> and <em>Queen</em>.
+                    </li>
+                    <li>In the bottom right Layers area, click the eye icon next to the ellipse thumbnail to hide the
+                        layer.</li>
+                    <li>In the bottom right Layers area, right click the Space Pirate text layer, then click Blending
+                        Options.</li>
+                    <li>On the left, click Inner Glow.</li>
+                    <li>Change the Color to #ffa200, the Source to Center, Choke to 20%, Size to 7 px, and Contour to
+                        "Linear".</li>
+                    <li>On the left, click Outer Glow.</li>
+                    <li>Change the Color to #4f94b1 and Size to 18 px.</li>
+                    <li>On the left, click Color Overlay.</li>
+                    <li>Change the Color to #ff0000 and Opacity to 10%.</li>
+                    <li>In the top right, click OK to commit the styles.</li>
+                    <li>Press T for the Type Tool and create a text box at the bottom of the canvas, with the edges
+                        aligned with the edges of the black rectangle.</li>
+                    <li>In the small box, change the font to "Agency FB" and size to 48 pt.</li>
+                    <li>Type the credits.</li>
+                    <li>While the blinking text cursor is in the credits text box, press Ctrl+A to select all text.</li>
+                    <li>In the rightmost Properties section, change the Set Leading to 48 pt, Tracking to -10, and
+                        Alignment to Center.</li>
+                    <li>Click and drag the Dolby image onto the canvas and adjust the size and position to fit below the
+                        credits
+                        text.</li>
+                    <li>In the top bar: Image > Adjustments > Invert (smart filter)</li>
+                    <li>Click and drag the PG-13 image onto the canvas and adjust the size and position to fit below the
+                        credits
+                        text.</li>
+                    <li>In the top bar: Image > Adjustments > Invert (smart filter)</li>
+                    <li>Click and drag the 20th Century Fox image onto the canvas and adjust the size and position to
+                        fit below the
+                        credits text.</li>
+                    <li>In the top bar: Image > Adjustments > Invert (smart filter)</li>
+                    <li>In the top bar: Image > Image Size</li>
+                    <li>Set the Resolution to 72 Pixels/Inch, and click OK.</li>
+                    <li>Shift+Ctrl+S to Save As a Photoshop file (.psd).</li>
+                    <li>In the top bar: File > Export > Export As</li>
+                    <li>Change the format to JPG. Click Export.</li>
+                </ol>
+            </details>
+        </article>
+        <hr class="invis">
+        <div class="center">
+            <h5>&mdash; Gallery &mdash;</h5>
+        </div>
+        <div class="gallery">
+            <div>
+                <a href="lab1a.html"><img src="../images/photoshop/lab1a_s.jpg" alt="cattle grazing" loading="lazy"></a>
+            </div>
+            <div>
+                <a href="lab1b.html"><img src="../images/photoshop/lab1b_s.jpg" alt="waning moon" loading="lazy"></a>
+            </div>
+            <div>
+                <a href="lab2a.html"><img style="object-position: top;" src="../images/photoshop/lab2a_s.jpg"
+                        alt="trekking 4 1 1 magazine, hiker silhouette" loading="lazy"></a>
+            </div>
+            <div>
+                <a href="lab2b.html"><img src="../images/photoshop/lab2b_s.jpg"
+                        alt="Leonard Nimoy vulcan salute, translucent over space" loading="lazy"></a>
+            </div>
+            <div>
+                <a href="lab3a.html"><img src="../images/photoshop/lab3a_s.jpg"
+                        alt="scientists in protective coveralls, inspecting telescope apparatus" loading="lazy"></a>
+            </div>
+            <div>
+                <a href="lab3b.html"><img src="../images/photoshop/lab3b_s.jpg" alt="log cabin" loading="lazy"></a>
+            </div>
+            <div>
+                <a href="lab4a.html"><img src="../images/photoshop/lab4a_s.jpg"
+                        alt="cat sitting on ledge, earth from space in background" loading="lazy"></a>
+            </div>
+            <div>
+                <a href="lab4b.html"><img src="../images/photoshop/lab4b_s.jpg"
+                        alt="Roosevelt arch gateway, earth from space inside gateway" loading="lazy"></a>
+            </div>
+            <div>
+                <a><img class="selected" src="../images/photoshop/lab5a_s.jpg"
+                        alt="space pirate queen Emeraldas movie poster, pirate woman in space" loading="lazy"></a>
+            </div>
+        </div>
+        <hr class="invis">
+    </main>
+
+    <footer>
+        <span>
+            <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="license"
+                title="CC BY-NC-SA 4.0">CC BY-NC-SA</a> (ɔ) 2024 - <span id="year"></span>
+            A. R. Thiele. Some rights reserved.
+        </span>
+    </footer>
+
+    <script src="../jquery-1.11.0.min.js"></script>
+    <script src="../script.js"></script>
+    <script src="/nav.js"></script>
+    <script>
+        function changeImage() {
+            var img = document.getElementById("imageChange");
+            if (img.src.includes("lab5a-original1.jpg")) {
+                img.src = "../images/photoshop/lab5a-original2.jpg";
+            }
+            else if (img.src.includes("lab5a-original2.jpg")) {
+                img.src = "../images/photoshop/lab5a.jpg";
+            }
+            else {
+                img.src = "../images/photoshop/lab5a-original1.jpg";
+            }
+        }
+    </script>
+
+</body>
+
+</html>

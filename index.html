@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | A. R. Thiele</title>
+    <link rel="icon" href="./images/favicon.ico" type="image/x-icon">
+    <link rel="icon" href="./images/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div id="spacer"></div>
+        <div id="banner">
+            <h1>A.R.Thiele</h1>
+        </div>
+        <nav id="navbar">
+            <ul id="menu">
+                <li><a href="#">Home</a></li>
+                <li>
+                    <a>Artwork</a>
+                    <ul>
+                        <li><a href="photoshop.html">Photoshop</a></li>
+                        <li><a href="gimp.html">GIMP</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a>Extras</a>
+                    <ul>
+                        <li><a href="videos.html">Videos</a></li>
+                        <li><a href="dnd.html">Dungeons & Dragons</a></li>
+                        <li><a href="attribution.html">Attribution</a></li>
+                    </ul>
+                </li>
+                <li class="float-right"><input type="button" id="dark-button" value="Light Mode"
+                        onclick="darkMode(), change()"></input>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <article>
+            <div class="center">
+                <h2>Home</h2>
+            </div>
+            <p>This is the first website I've ever made. It's the final project for both my Beginning Web Programming
+                and Web Design Tools classes.</p>
+            <p>The Beginning Web Programming course primarily focused on creating websites using HTML and CSS. Along
+                with the lessons provided by the instructor, I also read through other external resources and
+                experimented with a lot of different things in Visual Studio Code. Everything on this site was made by
+                hand in Visual Studio Code using only HTML, CSS, and some JavaScript.</p>
+            <p>The Web Design Tools course primarily focused on editing images with Photoshop, and I used Adobe
+                Photoshop 2024 for all the editing projects. Along with the lessons provided by the instructor, I also
+                read through the textbook <em>Adobe Photoshop Classroom in a Book</em> and utilized the resources
+                provided through Adobe's website to better learn different techniques.</p>
+            <p>I've used Photoshop in the past, but this was my first time in about 10 years using it again. A lot has
+                changed with Photoshop since then, so I was essentially relearning everything from the beginning
+                throughout the course. During that hiatus I've otherwise been using GIMP, a free and open source image
+                manipulation program similar to Photoshop.</p>
+            <p>I've included all of the projects I've worked on for this course with links to their own pages on the
+                <a href="photoshop.html">Photoshop</a> page. Each page has a description of what the requirements were
+                for the project, an explanation of my choices, and precise detailed steps on how the effects were
+                achieved, so anyone with Photoshop can follow along with the steps to achieve those same effects. I also
+                provided links to the original source images I used and their licenses on the
+                <a href="attribution.html">Attribution</a> page.
+            </p>
+            <p>The overall purpose of this website is to show what I've learned with web programming, as well as to show
+                a few of the creative works I've made, such as photo editing projects, video edits, and tabletop RPG
+                design.</p>
+        </article>
+        <br>
+        <hr>
+        <br>
+        <div class="info">
+            <h3><em>Artwork</em></h3>
+            <div>
+                <a href="photoshop.html">Photoshop</a>&nbsp;|
+                <a href="gimp.html">GIMP</a>
+            </div>
+            <h3><em>Extras</em></h3>
+            <div>
+                <a href="videos.html">Videos</a>&nbsp;|
+                <a href="dnd.html">Dungeons&nbsp;&&nbsp;Dragons</a>&nbsp;|
+                <a href="attribution.html">Attribution</a>
+            </div>
+            <br>
+        </div>
+
+
+        <hr class="invis">
+    </main>
+
+    <footer>
+        <span>
+            <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="license"
+                title="CC BY-NC-SA 4.0">CC BY-NC-SA</a> (ɔ) 2024 - <span id="year"></span>
+            A. R. Thiele. Some rights reserved.
+        </span>
+    </footer>
+
+    <script src="jquery-1.11.0.min.js"></script>
+    <script src="script.js"></script>
+    <script src="/nav.js"></script>
+
+</body>
+
+</html>

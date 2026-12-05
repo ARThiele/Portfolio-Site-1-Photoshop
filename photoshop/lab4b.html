@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab 4 (Unused) | A. R. Thiele</title>
+    <link rel="icon" href="../images/favicon.ico" type="image/x-icon">
+    <link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+
+    <header>
+        <div id="spacer"></div>
+        <div id="banner">
+            <h1>A.R.Thiele</h1>
+        </div>
+        <nav id="navbar">
+            <ul id="menu">
+                <li><a href="../index.html">Home</a></li>
+                <li>
+                    <a>Artwork</a>
+                    <ul>
+                        <li><a href="../photoshop.html">Photoshop</a></li>
+                        <li><a href="../gimp.html">GIMP</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a>Extras</a>
+                    <ul>
+                        <li><a href="../videos.html">Videos</a></li>
+                        <li><a href="../dnd.html">Dungeons & Dragons</a></li>
+                        <li><a href="../attribution.html">Attribution</a></li>
+                    </ul>
+                </li>
+                <li class="float-right"><input type="button" id="dark-button" value="Light Mode"
+                        onclick="darkMode(), change()"></input>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <div class="center">
+            <h2>Lab 4 (Unused)</h2>
+            <img style="max-width: 85vw; max-height: 85vh; cursor: pointer;" src="../images/photoshop/lab4b.jpg"
+                alt="Roosevelt arch gateway, earth from space inside gateway" id="imageChange" onclick="changeImage()">
+            <br><span class="gray"><small>Click the image to see a before and after.</small></span>
+        </div>
+        <article>
+            <h3><em>Gateway to Earth</em></h3>
+            <h4>Masking</h4>
+            <p>This was my original attempt at <a href="lab4a.html">Lab 4</a>, but I was unsatisfied with the result and
+                started over with a different pair of images. I wanted to keep this image and make a page for it to show
+                that not everything works out how you want it to, and you can only improve if you keep putting in an
+                active effort.</p>
+            <p>I chose an image of the Roosevelt Arch in Yellowstone National Park because I wanted an arch where I
+                could easily mask out its interior. I also liked the quote, "For the Benefit and Enjoyment
+                of the People". For the second image I chose an image of Earth in space to imply a kind of magical
+                portal to another world.</p>
+            <p>I tried a couple of various inner arch images; different galaxies, nebulas, and other NASA photos, like
+                what's seen in the banner at the top of the page, but I liked this Earth photo the most. I tried various
+                framings of Earth, but nothing looked all that good to me. There was also noticable
+                artifacting/feathering around the mask, like what you'd see on a cheap green screen effect, and I didn't
+                like that either. Even though I didn't submit this, I took the techniques I learned and the general
+                theme of
+                this project and used those on the lab that I did submit.</p>
+        </article>
+        <article>
+            <details>
+                <summary>
+                    Detailed Steps
+                </summary>
+                <ol>
+                    <li>Open the first image file (gate).</li>
+                    <li>Click and drag the same image file (gate) from your computer's folder and drop it onto the
+                        canvas
+                        area to add as a second layer.</li>
+                    <li>In the bottom right Layers area, click the eye icon next to the "Background" gate thumbnail to
+                        hide
+                        the layer.</li>
+                    <li>In the left toolbar click Object Selection Tool.</li>
+                    <li>Click the sky, then hold Shift and click the mountain to select both the sky and the mountain.
+                    </li>
+                    <li>Right click > Select Inverse</li>
+                    <li>Click the layer mask icon on the bottom right.</li>
+                    <li>Press B for the Brush Tool, and press X to invert the palette (white over black).</li>
+                    <li>In the top toolbar click the dropdown arrow by the circle icon (brush size), and change the Size
+                        to
+                        200 px.</li>
+                    <li>Paint around the edges of the gate.</li>
+                    <li>Hold Alt and click the layer mask thumbnail next to the gate layer.</li>
+                    <li>Use the paintbrush to clean up the edges more precisely.</li>
+                    <li>Press X to invert the palette (black over white).</li>
+                    <li>Click the brush size dropdown arrow and change the Size to 50 px and Hardness to 50%.</li>
+                    <li>Ctrl+&#xFF0B; to zoom in on the gate entrance.</li>
+                    <li>While still viewing the black and white layer mask, use the paint brush to clean up the black
+                        area of the gate entrance.</li>
+                    <li>Hold Alt and click the layer mask thumbnail next to the gate layer to go back to the original
+                        view.</li>
+                    <li>Click and drag the second image (Earth) onto the canvas.</li>
+                    <li>In the bottom right Layers area, click and drag the Earth layer below the masked gate layer.
+                    </li>
+                    <li>Press V for the Move Tool and move the Earth image down 67 px and left 79 px.</li>
+                    <li>Alt+Ctrl+I to open the Image Size property.</li>
+                    <li>Keep Width/Height locked. Change units to pixels. Change Height to 800 px.</li>
+                    <li>Shift+Ctrl+S to Save As a Photoshop file (.psd).</li>
+                    <li>In the top bar: File > Export > Export As</li>
+                    <li>Change the format to JPG. Click Export.</li>
+                </ol>
+            </details>
+        </article>
+        <hr class="invis">
+        <div class="center">
+            <h5>&mdash; Gallery &mdash;</h5>
+        </div>
+        <div class="gallery">
+            <div>
+                <a href="lab1a.html"><img src="../images/photoshop/lab1a_s.jpg" alt="cattle grazing" loading="lazy"></a>
+            </div>
+            <div>
+                <a href="lab1b.html"><img src="../images/photoshop/lab1b_s.jpg" alt="waning moon" loading="lazy"></a>
+            </div>
+            <div>
+                <a href="lab2a.html"><img style="object-position: top;" src="../images/photoshop/lab2a_s.jpg"
+                        alt="trekking 4 1 1 magazine, hiker silhouette" loading="lazy"></a>
+            </div>
+            <div>
+                <a href="lab2b.html"><img src="../images/photoshop/lab2b_s.jpg"
+                        alt="Leonard Nimoy vulcan salute, translucent over space" loading="lazy"></a>
+            </div>
+            <div>
+                <a href="lab3a.html"><img src="../images/photoshop/lab3a_s.jpg"
+                        alt="scientists in protective coveralls, inspecting telescope apparatus" loading="lazy"></a>
+            </div>
+            <div>
+                <a href="lab3b.html"><img src="../images/photoshop/lab3b_s.jpg" alt="log cabin" loading="lazy"></a>
+            </div>
+            <div>
+                <a href="lab4a.html"><img src="../images/photoshop/lab4a_s.jpg"
+                        alt="cat sitting on ledge, earth from space in background" loading="lazy"></a>
+            </div>
+            <div>
+                <a><img class="selected" src="../images/photoshop/lab4b_s.jpg"
+                        alt="Roosevelt arch gateway, earth from space inside gateway" loading="lazy"></a>
+            </div>
+            <div>
+                <a href="lab5a.html"><img src="../images/photoshop/lab5a_s.jpg"
+                        alt="space pirate queen Emeraldas movie poster, pirate woman in space" loading="lazy"></a>
+            </div>
+        </div>
+        <hr class="invis">
+    </main>
+    
+    <footer>
+        <span>
+            <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="license"
+                title="CC BY-NC-SA 4.0">CC BY-NC-SA</a> (ɔ) 2024 - <span id="year"></span>
+            A. R. Thiele. Some rights reserved.
+        </span>
+    </footer>
+
+    <script src="../jquery-1.11.0.min.js"></script>
+    <script src="../script.js"></script>
+    <script src="/nav.js"></script>
+    <script>
+        function changeImage() {
+            var img = document.getElementById("imageChange");
+            if (img.src.includes("lab4b-original1.jpg")) {
+                img.src = "../images/photoshop/lab4b-original2.jpg";
+            }
+            else if (img.src.includes("lab4b-original2.jpg")) {
+                img.src = "../images/photoshop/lab4b.jpg";
+            }
+            else {
+                img.src = "../images/photoshop/lab4b-original1.jpg";
+            }
+        }
+    </script>
+
+</body>
+
+</html>

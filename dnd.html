@@ -1,0 +1,958 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dungeons & Dragons | A. R. Thiele</title>
+    <link rel="icon" href="./images/favicon.ico" type="image/x-icon">
+    <link rel="icon" href="./images/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div id="spacer"></div>
+        <div id="banner">
+            <h1>A.R.Thiele</h1>
+        </div>
+        <nav id="navbar">
+            <ul id="menu">
+                <li><a href="index.html">Home</a></li>
+                <li>
+                    <a>Artwork</a>
+                    <ul>
+                        <li><a href="photoshop.html">Photoshop</a></li>
+                        <li><a href="gimp.html">GIMP</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a>Extras</a>
+                    <ul>
+                        <li><a href="videos.html">Videos</a></li>
+                        <li><a href="#">Dungeons & Dragons</a></li>
+                        <li><a href="attribution.html">Attribution</a></li>
+                    </ul>
+                </li>
+                <li class="float-right"><input type="button" id="dark-button" value="Light Mode"
+                        onclick="darkMode(), change()"></input>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <article>
+            <div class="center">
+                <h2>Dungeons & Dragons</h2>
+                <h3>5e Homebrew Rules</h3>
+            </div>
+            <p>This is a collection of different D&D 5e homebrew rules that I've developed or that others have made that
+                I've used in my games. Everything is contained within this page, allowing for easier search
+                functionality, but you can collapse and open sections by clicking on the section heading name. There's
+                also links below to go directly to a section.</p>
+        </article>
+        <br>
+        <hr>
+        <br>
+        <article style="text-align: left;">
+            <div>
+                <strong>Character Creation</strong><br>
+                <a href="#stat72">72&nbsp;Point&nbsp;Stat&nbsp;Distribution</a>&nbsp;|
+                <a href="#backgrounds">Backgrounds</a>&nbsp;|
+                <a href="#raceAbility">Race&nbsp;Ability&nbsp;Scores</a>&nbsp;|
+                <a href="#startingGold">Additional&nbsp;Starting&nbsp;Gold</a>
+            </div>
+            <div>
+                <strong>Classes</strong><br>
+                <a href="#customDisciplines">Monk - Way of the Four&nbsp;Elements Custom&nbsp;Disciplines</a>
+            </div>
+            <div>
+                <strong>Magic Items</strong><br>
+                <a href="#magicItemCategories">Categories</a>&nbsp;|
+                <a href="#spellsAndCharges">Spells&nbsp;and&nbsp;Charges</a>&nbsp;|
+                <a href="#magicItemEnhancements">Enhancements</a>&nbsp;|
+                <a href="#weaponEnhancements">Weapon&nbsp;Enhancements</a>&nbsp;|
+                <a href="#armorEnhancements">Armor&nbsp;Enhancements</a>&nbsp;|
+                <a href="#shieldEnhancements">Shield&nbsp;Enhancements</a>&nbsp;|
+                <a href="#otherEnhancements">Other&nbsp;Enhancements</a>&nbsp;|
+                <a href="#plusModifiers">Plus&nbsp;Modifiers</a>&nbsp;|
+                <a href="#specialMaterials">Special&nbsp;Materials</a>
+            </div>
+            <div>
+                <strong>Crafting</strong><br>
+                <a href="#craftingItems">Items</a>&nbsp;|
+                <a href="#craftingMagicItems">Magic&nbsp;Items</a>&nbsp;|
+                <a href="#craftingSpellScrolls">Spell&nbsp;Scrolls</a>
+            </div>
+            <div>
+                <strong>Spells</strong><br>
+                <a href="#spellExpansion">Spell List Expansion</a>
+            </div>
+        </article>
+        <br>
+        <hr>
+        <br>
+        <article>
+            <h2>Character Creation</h2>
+            <details open>
+                <summary>
+                    <h3 id="stat72">72 Point Stat Distribution</h3>
+                </summary>
+                <p>Rather than rolling for your stats, using the standard array, or using the point buy system to
+                    determine your character's ability scores, you can instead distribute 72 points among your
+                    abilities. I got this number from adding together the standard array points. The point buy total
+                    also comes out to approximately 72.</p>
+                <div class="gray">
+                    <p>You start with all of your character's ability scores set to 0, and you
+                        distribute points to your six abilities from a pool of 72 points.</p>
+                </div>
+                <p>For example: You put 18 points in Strength, leaving you with 54 points left in your pool. You put 14
+                    points in Dexterity, leaving you now with 40 points in your pool. Putting 13 points in Constitution
+                    leaves you now with 27 points, 6 points in Intelligence leaves 21 points, and 10 points in Wisdom
+                    leaves 11 points, which is all that's left for the final Charisma score, for a result of:
+                    <span class="gray">&emsp;STR: 18 &mdash; DEX: 14 &mdash; CON: 13 &mdash;
+                        INT: 6 &mdash; WIS: 10 &mdash; CHA: 11</span>
+                </p>
+                <p>By default there's no limitations, but as an optional rule the DM can set a minimum and maximum
+                    score, similar to the point buy system's minimum 8 and maximum 15. It's recommended to not have any
+                    ability scores below 4.</p>
+                <p>If you're playing in a game with additional abilities, like Honor or Sanity, you can add 11 more
+                    points to the pool for each additional ability (<cite>DMG p264</cite>).</p>
+                <br>
+            </details>
+            <details open>
+                <summary>
+                    <h3 id="backgrounds">Backgrounds</h3>
+                </summary>
+                <p>This is my version of custom backgrounds based on what's in the <em>Player's Handbook</em> (<cite>PHB
+                        p126</cite>), what's in the current One D&D playtest, and what I've seen others similarly do.
+                </p>
+                <div class="gray">
+                    <p><strong>Skill Proficiencies:</strong><br>
+                        Pick 2</p>
+                    <p><strong>Tool Proficiency:</strong><br>
+                        Pick 1</p>
+                    <p><strong>Feat:</strong><br>
+                        Pick 1</p>
+                    <p><strong>Languages (Optional):</strong><br>
+                        Replace any from your Race</p>
+                    <p><strong>50 gp worth of equipment</strong></p>
+                </div>
+                <p>As an optional rule, you can choose any 2 languages instead of 1 tool proficiency.</p>
+                <p>You can use this as a template for existing backgrounds, where everything listed above would
+                    essentially replace what's in the original background. The feat from the custom background would
+                    replace the feature from the original background (<em>e.g.</em> Skulker replacing Criminal Contact
+                    for the Criminal background), though you could choose to also keep the original feature as some
+                    narrative flair if it makes sense for your character.</p>
+                <p>Here's two examples:</p>
+                <div class="tableContainer">
+                    <div>
+                        <span style="text-decoration: underline;"><strong>Criminal</strong></span><br>
+                        <p><strong>Skill Proficiencies:</strong><br>
+                            Sleight of Hand, Stealth</p>
+                        <p><strong>Tool Proficiency:</strong><br>
+                            Thieves' Tools</p>
+                        <p><strong>Feat:</strong><br>
+                            Skulker</p>
+                    </div>
+                    <div>
+                        <span style="text-decoration: underline;"><strong>Herbalist</strong></span><br>
+                        <p><strong>Skill Proficiencies:</strong><br>
+                            Medicine, Nature</p>
+                        <p><strong>Tool Proficiency:</strong><br>
+                            Herbalism Kit</p>
+                        <p><strong>Feat:</strong><br>
+                            Healer</p>
+                    </div>
+                </div>
+                <br>
+            </details>
+            <details open>
+                <summary>
+                    <h3 id="raceAbility">Race Ability Scores</h3>
+                </summary>
+                <p>This is essentially just the ability scores for custom lineages that's used in more recent books. You
+                    ignore the given race ability scores and substitute them with your own.</p>
+                <div class="gray">
+                    <p><strong>Ability Score Increases:</strong><br>
+                        Choose one of:&emsp;(a) Any +2/+1&emsp;(b) Any +1/+1/+1</p>
+                </div>
+                <p>The DM can decide on a different ability score distribution; such as only +2/+1 being allowed, or
+                    also allowing a +3 to one ability. You could also tie the ability score increases to the background
+                    rather than the race, like how it's done in the One D&D playtest, if that makes more sense
+                    (<em>e.g.</em> an Acolyte getting +2 WIS/+1 INT, or a Soldier getting +1 STR/+1 DEX/+1 CON).</p>
+                <br>
+            </details>
+            <details open>
+                <summary>
+                    <h3 id="startingGold">Additional Starting Gold</h3>
+                </summary>
+                <p>This is a more precise variation of the additional higher level starting gold found in the
+                    <em>Dungeon Master's Guide</em> (<cite>DMG p38</cite>). You would give the character the listed gp
+                    based on their level, as well as the gp and equipment they get from their background and class at
+                    1<sup>st</sup> level.
+                </p>
+                <p>The "To Next Level" column shows how much gp is added from one level to the next, to better show
+                    how the numbers are distributed.</p>
+                <div class="gray">
+                    <div class="tableContainer">
+                        <table>
+                            <tr>
+                                <th>Level</th>
+                                <th>GP</th>
+                                <th>To Next Level</th>
+                            </tr>
+                            <tr>
+                                <td>1</td>
+                                <td>0 gp</td>
+                                <td>+100 gp</td>
+                            </tr>
+                            <tr>
+                                <td>2</td>
+                                <td>100 gp</td>
+                                <td>+200 gp</td>
+                            </tr>
+                            <tr>
+                                <td>3</td>
+                                <td>300 gp</td>
+                                <td>+200 gp</td>
+                            </tr>
+                            <tr>
+                                <td>4</td>
+                                <td>500 gp</td>
+                                <td>+250 gp</td>
+                            </tr>
+                            <tr>
+                                <td>5</td>
+                                <td>750 gp</td>
+                                <td>+250 gp</td>
+                            </tr>
+                            <tr>
+                                <td>6</td>
+                                <td>1,000 gp</td>
+                                <td>+500 gp</td>
+                            </tr>
+                            <tr>
+                                <td>7</td>
+                                <td>1,500 gp</td>
+                                <td>+500 gp</td>
+                            </tr>
+                            <tr>
+                                <td>8</td>
+                                <td>2,000 gp</td>
+                                <td>+1,000 gp</td>
+                            </tr>
+                            <tr>
+                                <td>9</td>
+                                <td>3,000 gp</td>
+                                <td>+1,000 gp</td>
+                            </tr>
+                            <tr>
+                                <td>10</td>
+                                <td>4,000 gp</td>
+                                <td>+1,000 gp</td>
+                            </tr>
+                        </table>
+                        <table>
+                            <tr>
+                                <th>Level</th>
+                                <th>GP</th>
+                                <th>To Next Level</th>
+                            </tr>
+                            <tr>
+                                <td>11</td>
+                                <td>5,000 gp</td>
+                                <td>+2,500 gp</td>
+                            </tr>
+                            <tr>
+                                <td>12</td>
+                                <td>7,500 gp</td>
+                                <td>+2,500 gp</td>
+                            </tr>
+                            <tr>
+                                <td>13</td>
+                                <td>10,000 gp</td>
+                                <td>+2,500 gp</td>
+                            </tr>
+                            <tr>
+                                <td>14</td>
+                                <td>12,500 gp</td>
+                                <td>+2,500 gp</td>
+                            </tr>
+                            <tr>
+                                <td>15</td>
+                                <td>15,000 gp</td>
+                                <td>+2,500 gp</td>
+                            </tr>
+                            <tr>
+                                <td>16</td>
+                                <td>17,500 gp</td>
+                                <td>+2,500 gp</td>
+                            </tr>
+                            <tr>
+                                <td>17</td>
+                                <td>20,000 gp</td>
+                                <td>+10,000 gp</td>
+                            </tr>
+                            <tr>
+                                <td>18</td>
+                                <td>30,000 gp</td>
+                                <td>+10,000 gp</td>
+                            </tr>
+                            <tr>
+                                <td>19</td>
+                                <td>40,000 gp</td>
+                                <td>+10,000 gp</td>
+                            </tr>
+                            <tr>
+                                <td>20</td>
+                                <td>50,000 gp</td>
+                                <td>&nbsp;</td>
+                            </tr>
+                        </table>
+                    </div>
+                </div>
+                <p>As an option, you could also add another 1d10 &times; 25 gp for levels 1-10, and 1d10 &times; 250 gp
+                    for levels 11-20, like what's listed in the <em>Dungeon Master's Guide</em>.</p>
+                <p>Alternatively, you can use the simple formula of <span class="gray">(<var class="vollkorn">y</var>
+                        &times; 10)<sup>2</sup></span>, with the <var class="vollkorn">y</var> being the character's
+                    level.<br>
+                    For example: A 6<sup>th</sup> level character's additional gold would be (6 &times; 10)<sup>2</sup>,
+                    or (60 &times; 60) = 3,600. While easier to remember, this method will give approximately three
+                    times as much gp as the default homebrew method up until end game higher levels. You could also
+                    always change the numeric value (10) to adjust the amount as you see fit.</p>
+            </details>
+        </article>
+        <br>
+        <hr>
+        <br>
+        <article>
+            <h2>Classes</h2>
+            <details open>
+                <summary>
+                    <h3 id="customDisciplines">Monk - Way of the Four Elements Custom Disciplines</h3>
+                </summary>
+                <p>This is for custom Elemental Disciplines, to give more options to choose from. Most disciplines just
+                    cast spells, like Fist of Four Thunders casting the Thunderwave spell, so my homebrew for this
+                    subclass is to allow for custom spell disciplines. Spells are taken from the sorcerer spell list, as
+                    the sorcerer has more elemental themed spells than the other classes.</p>
+                <p>Allowing custom Elemental Disciplines turns the Four Elements monk into a kind of inverted warlock,
+                    where the warlock has many spells and few spell slots and the Four Elements monk has few spells
+                    (disciplines) and many spell slots (ki points).</p>
+                <div class="gray">
+                    <p>An Elemental Discipline is a magical effect and not a spell, but must abide by the rules of the
+                        spell (<em>e.g.</em> targeting one creature you can see, or concentration). It can still be
+                        dispelled by effects like the Dispel Magic spell.</p>
+                    <p>You can choose any sorcerer spell as a custom Elemental Discipline:<br>
+                        Up to a 1<sup>st</sup> level spell at level 3<br>
+                        Up to a 2<sup>nd</sup> level spell at level 5<br>
+                        Up to a 3<sup>rd</sup> level spell at level 9<br>
+                        Up to a 4<sup>th</sup> level spell at level 13<br>
+                        Up to a 5<sup>th</sup> level spell at level 17</p>
+                    <p>The ki point cost to use the Elemental Discipline is the level of the spell plus 1 (<em>e.g.</em>
+                        the 3<sup>rd</sup> level spell Lightning Bolt costs 4 ki points).</p>
+                    <p>You can only target yourself if a custom Elemental Discipline spell targets a willing creature or
+                        otherwise benefits a creature (<em>e.g.</em> Jump or Water Walk).</p>
+                    <p>You can still upcast a custom Elemental Discipline spell if you're capable of doing so.</p>
+                </div>
+                <p>By default, the ruling is that an Elemental Discipline isn't technically casting a spell, to allow
+                    synergy with multiclassing other classes like the barbarian. The Shadow monk's Shadow Arts also
+                    function similarly to Elemental Disciplines, but are written as duplicating a spell effect rather
+                    than actually casting a spell, so the Four Elements monk should work the same way. The DM can
+                    instead decided to abide by the original ruling of the disciplines counting as spellcasting
+                    (<cite>PHB p80</cite>).</p>
+                <p>You can only target yourself with beneficial spells to keep it balanced and consistent with the other
+                    Elemental Disciplines.</p>
+            </details>
+        </article>
+        <br>
+        <hr>
+        <br>
+        <article>
+            <h2>Magic Items</h2>
+            <details open>
+                <summary>
+                    <h3 id="magicItemCategories">Categories</h3>
+                </summary>
+                <p>This is a comprehensive template for custom magic items. This doesn't replace all the other magic
+                    items, it just adds more options within a simple template for easier magic item creation.</p>
+                <p>There are four separate categories of magic items: weapons, armor, shields, and other. "Other"
+                    encompasses anything that can be held or worn and isn't considered a weapon, armor, or a shield
+                    (<em>e.g.</em> a ring, a cloak, a wand, smith's tools, playing cards, etc).</p>
+                <p>All types of magic items can cast spells contained within them and can contain one magical
+                    enhancement. Weapons, armor, and shields can have plus modifiers, and only weapons and armor can
+                    have one special material. The rulings for all these item effects work with one another, so their
+                    descriptions are with that assumption. You can choose to change those rulings, using the official
+                    D&D rules or your own.</p>
+                <div class="gray">
+                    <div class="tableContainer">
+                        <table>
+                            <tr>
+                                <th>Weapon</th>
+                                <th>Armor</th>
+                                <th>Shield</th>
+                                <th>Other</th>
+                            </tr>
+                            <tr>
+                                <td class="center" colspan="4">Spells</td>
+                            </tr>
+                            <tr>
+                                <td class="center" colspan="4">1 Enhancement</td>
+                            </tr>
+                            <tr>
+                                <td class="center" colspan="3">Plus Modifier</td>
+                            </tr>
+                            <tr>
+                                <td class="center" colspan="2">1 Special Material</td>
+                            </tr>
+                        </table>
+                    </div>
+                </div>
+                <p>Any character of any class can use a magic item. There are no restrictions.</p>
+                <p>To compensate for how magic items work with these rules, an artificer feature and a Thief rogue
+                    feature should change. Changes in italics.</p>
+                <div class="gray">
+                    <p style="text-decoration: underline;"><strong>Artificer</strong></p>
+                    <p><strong>Magic Item Savant:</strong> 14<sup>th</sup> level<br>
+                        Your skill with magic items deepens:<br>
+                        You can attune to up to five magic items at once.<br>
+                        <em>You can use a magic item you are not attuned to.</em>
+                    </p>
+                </div>
+                <div class="gray">
+                    <p style="text-decoration: underline;"><strong>Rogue - Thief</strong></p>
+                    <p><strong>Use Magic Device:</strong> 13<sup>th</sup> level<br>
+                        By 13<sup>th</sup> level, you have learned enough about the workings of magic that you can
+                        improvise the use of items even when they are not intended for you. <em>You can use a magic item
+                            you are not attuned to.</em></p>
+                </div>
+                <br>
+            </details>
+            <details open>
+                <summary>
+                    <h3 id="spellsAndCharges">Spells and Charges</h3>
+                </summary>
+                <p>The magic items in this homebrew essentially primarily cast spells, similar to magic items like the
+                    Boots of Levitation, rather than having their own unique effects.</p>
+                <div class="gray">
+                    <p>You can add any number of any level 1 through 9 spells to a magic item.</p>
+                    <p>A magic item can have up to 9 charges, which act similar to spell slots, and needs a minimum
+                        number of total charges equal to the level of the highest level spell it contains in order to
+                        cast any spells. All spells within the magic item pull from the same pool of charges.</p>
+                    <p>To cast a spell from the magic item, you must expend a number of charges equal to the spell's
+                        level, exactly like regular spellcasting. You can also upcast the spell for each additional
+                        charge you expend.</p>
+                    <p>For example: You have a wand of Fireball with a total of 4 charges
+                        [&#9672;&#9672;&#9672;&#9672;]. Fireball, a 3<sup>rd</sup> level spell, can be cast at either
+                        3<sup>rd</sup> level by expending 3 charges [&#9670;&#9670;&#9670;&#9672;], or 4<sup>th</sup>
+                        level by expending 4 charges [&#9670;&#9670;&#9670;&#9670;], but cannot be cast at a higher
+                        level as the magic item doesn't contain enough charges for a 5<sup>th</sup> level or higher
+                        upcast [&#9670;&#9670;&#9670;&#9670;&Cross;]. If the wand has only 2 charges left of its total
+                        of 4 [&#9672;&#9672;&#9671;&#9671;], Fireball cannot be cast, as it requires a minimum of 3
+                        charges.</p>
+                    <p>The magic item regains 1 expended charge per long rest.</p>
+                    <p>Adding any spells to an item makes it magical, and adds the attunement requirement to the item,
+                        but does not bypass resistances. Only silver weapons can overcome resistances and immunities to
+                        attacks and damage.</p>
+                    <p>The number of charges a magic item has is revealed when the magic item is identified.
+                        Additionally, when an item regains charges, the creature attuned to it learns how many charges
+                        it has.</p>
+                    <p><strong>Spell save DC</strong> = 8 + your proficiency bonus<br>
+                        <strong>Spell attack modifier</strong> = your proficiency bonus
+                    </p>
+                </div>
+                <p>By default, there is no hard limit on the number of spells in a magic item. The balance behind this
+                    is that the resource cost and the default ruling for charges creates a soft limit. As an optional
+                    rule, the DM could decide to place a hard limit on the number of spells in magic items.</p>
+                <p>The default 9 charge limit is to weigh the magic item in favor of lower level spells, with only one
+                    9<sup>th</sup> level spell able to be cast with max charges, but as an optional rule the DM can
+                    choose to change the charge limit number. The DM can also decide to change how frequently a magic
+                    item recharges, like 1 charge per dawn instead of 1 charge per long rest.</p>
+                <p>The exclusion of ability modifiers in spell attacks and spell saves is to allow non-casters to cast
+                    spells, and for magic items to be weaker than spellcasters and not overshadow them.</p>
+                <p>Cantrips aren't included since I couldn't find an elegant way to balance them, as they're
+                    infinite-use spells that scale with a character's level.</p>
+                <br>
+            </details>
+            <details open>
+                <summary>
+                    <h3 id="magicItemEnhancements">Enhancements</h3>
+                </summary>
+                <p>Enhancements are extra effects the magic item can do. All of the enhancements I've listed are pulled
+                    from items in official D&D books that share a similar effect. This isn't an exhaustive list and is
+                    open to as many additional custom enhancements you want to add.</p>
+                <div class="gray">
+                    <p>An item may only have 1 enhancement.</p>
+                    <p>Adding an enhancement to an item makes it magical, and adds the attunement requirement to the
+                        item, but does not bypass resistances. Only silver weapons can overcome resistances and
+                        immunities to attacks and damage.
+                    </p>
+                </div>
+                <br>
+            </details>
+            <details open>
+                <summary>
+                    <h3 id="weaponEnhancements">Weapon Enhancements</h3>
+                </summary>
+                <div class="gray">
+                    <p style="text-decoration: underline;"><strong>Elemental Weapon:</strong></p>
+                    <p>Choose an elemental type from acid, cold, fire, force, lightning, necrotic, poison, psychic,
+                        radiant, or thunder.</p>
+                    <p>When you hit with an attack using this weapon, the target takes an extra 1d6 damage of the
+                        chosen elemental type.</p>
+                </div>
+                <div class="gray">
+                    <p style="text-decoration: underline;"><strong>Slayer Weapon:</strong></p>
+                    <p>Choose a creature type from aberration, beast, celestial, construct, dragon, elemental, fey,
+                        fiend, giant, monstrosity, ooze, plant, or undead.</p>
+                    <p>When you hit a creature of the chosen type with this weapon, the creature takes double
+                        damage of the weapon's type.</p>
+                </div>
+                <div class="gray">
+                    <p style="text-decoration: underline;"><strong>Returning Weapon:</strong></p>
+                    <p>This weapon returns to your hand immediately after it is used to make a ranged attack.</p>
+                </div>
+                <p>Elemental weapons are effectively a broader version of weapons like Flametongue or Frostbrand. Slayer
+                    weapons are like a broader and more consistent version of weapons like the Giant Slayer or Dragon
+                    Slayer Longsword. Returning weapons are essentially the artificer infusion of the same name
+                    (<cite>ERLW p63</cite>) without the +1 bonus.</p>
+                <p>The DM can choose to restrict certain elemental types or creature types, or add humanoid creature
+                    types&mdash;like goblins or dwarves&mdash;which are excluded by default.</p>
+                <br>
+            </details>
+            <details open>
+                <summary>
+                    <h3 id="armorEnhancements">Armor Enhancements</h3>
+                </summary>
+                <div class="gray">
+                    <p style="text-decoration: underline;"><strong>Elemental Armor:</strong></p>
+                    <p>Choose an elemental type from acid, cold, fire, force, lightning, necrotic, poison, psychic,
+                        radiant, or thunder.</p>
+                    <p>You have resistance to damage of the chosen elemental type while you wear this armor.</p>
+                </div>
+                <div class="gray">
+                    <p style="text-decoration: underline;"><strong>Cast-Off Armor:</strong></p>
+                    <p>You can don or doff this armor as an action.</p>
+                </div>
+                <div class="gray">
+                    <p style="text-decoration: underline;"><strong>Glamoured Armor:</strong></p>
+                    <p>While wearing this armor, you can use a bonus action to speak the armor's command word and cause
+                        the armor to assume the appearance of a normal set of clothing or some other kind of armor. You
+                        decide what it looks like, including color, style, and accessories, but the armor retains its
+                        normal bulk and weight. The illusory appearance lasts until you use this property again or
+                        remove the armor.</p>
+                </div>
+                <div class="gray">
+                    <p style="text-decoration: underline;"><strong>Mariner's Armor:</strong></p>
+                    <p>While wearing this armor, you have a swimming speed equal to your walking speed. In addition,
+                        whenever you start your turn underwater with 0 hit points, the armor causes you to rise 60 feet
+                        toward the surface per turn.</p>
+                </div>
+                <p>Elemental armor is just the Armor of Resistance (<cite>DMG p162</cite>). Cast-off armor is directly
+                    from <em>Xanathar's Guide to Everything</em> (<cite>XGE p136</cite>). Glamoured armor is a broader
+                    version of Glamoured Studded Leather (<cite>DMG p172</cite>). Mariner's armor is directly from the
+                    <em>Dungeon Master's Guide</em> (<cite>DMG p181</cite>).
+                </p>
+                <br>
+            </details>
+            <details open>
+                <summary>
+                    <h3 id="shieldEnhancements">Shield Enhancements</h3>
+                </summary>
+                <div class="gray">
+                    <p style="text-decoration: underline;"><strong>Elemental Shield:</strong></p>
+                    <p>Choose an elemental type from acid, cold, fire, force, lightning, necrotic, poison, psychic,
+                        radiant, or thunder.</p>
+                    <p>You have resistance to damage of the chosen elemental type while you hold this shield.</p>
+                </div>
+                <div class="gray">
+                    <p style="text-decoration: underline;"><strong>Shield of Protection:</strong></p>
+                    <p>You gain a +1 bonus to all saving throws while you hold this shield.</p>
+                </div>
+                <p>Shields of protection are essentially the Ring of Protection (<cite>DMG p191</cite>) without the +1
+                    AC bonus.</p>
+                <br>
+            </details>
+            <details open>
+                <summary>
+                    <h3 id="otherEnhancements">Other Enhancements</h3>
+                </summary>
+                <div class="gray">
+                    <p style="text-decoration: underline;"><strong>Elemental Item:</strong></p>
+                    <p>Choose an elemental type from acid, cold, fire, force, lightning, necrotic, poison, psychic,
+                        radiant, or thunder.</p>
+                    <p>You have resistance to damage of the chosen elemental type while you while you wear or hold this
+                        item.</p>
+                </div>
+                <div class="gray">
+                    <p style="text-decoration: underline;"><strong>Item of Protection:</strong></p>
+                    <p>You gain a +1 bonus to all saving throws while you wear or hold this item.</p>
+                </div>
+                <div class="gray">
+                    <p style="text-decoration: underline;"><strong>Lucky Item:</strong></p>
+                    <p>You gain 1 Luck point.</p>
+                    <p>Whenever you make an attack roll, an ability check, or a saving throw, you can spend the Luck
+                        point to roll an additional d20, and choose which of the d20s is used. You can also spend the
+                        Luck point when an attack roll is made against you. Roll a d20, and then choose whether the
+                        attack uses the attacker's roll or yours.</p>
+                    <p>You regain the expended Luck point when you finish a long rest.</p>
+                </div>
+                <p>Lucky items are a weaker item version of the Lucky feat. I personally dislike the Lucky feat, as I
+                    feel it encourages boring gameplay, so lucky items are my compromise replacement of the Lucky feat.
+                    A character can still replicate the full Lucky feat&mdash;with 3 Luck points&mdash;by using up all 3
+                    of their attunement slots to attune to 3 lucky items.</p>
+                <p>If you're playing in a game that doesn't prohibit the Lucky feat, you can combine the Luck points
+                    from your lucky items with the Luck points from the Lucky feat, for a maximum of 6 Luck points, the
+                    same as the Lucky feat from the One D&D playtest.</p>
+                <br>
+            </details>
+            <details open>
+                <summary>
+                    <h3 id="plusModifiers">Plus Modifiers</h3>
+                </summary>
+                <div class="gray">
+                    <p>Add a +1, +2, or +3 bonus to attack and damage rolls for weapons, or a +1, +2, or +3 bonus to AC
+                        for shields and armor.</p>
+                    <p>The modifier can be upgraded.</p>
+                    <p>Adding a plus modifier to an item does not make it magical and does not add the attunement
+                        requirement to the item.</p>
+                </div>
+                <p>This is essentially just the standard rule for plus modifiers from the <em>Dungeon Master's
+                        Guide</em>. I removed plus modifiers turning items magical because that never really made sense
+                    to me. I view the plus modifiers as the item instead having better craftsmanship, and use silver
+                    weapons as the replacement for overcoming resistances. Making plus modified weapons non-magical also
+                    allows for spells like Magic Weapon to be used on it.</p>
+                <br>
+            </details>
+            <details open>
+                <summary>
+                    <h3 id="specialMaterials">Special Materials</h3>
+                </summary>
+                <p>Special materials are rare materials that the item is made out of or coated in that confer special
+                    properties. These materials include silver, mithral, and adamantine.</p>
+                <div class="gray">
+                    <p>An item can be made of only one special material.</p>
+                    <p>Adding a special material to an item does not make it magical and does not add the attunement
+                        requirement to the item.</p>
+                </div>
+                <div class="gray">
+                    <p style="text-decoration: underline;"><strong>Silver:</strong></p>
+                    <p>You can coat a single weapon, armor, or 10 pieces of ammunition in silver for 100 gp.</p>
+                    <p><span><strong>Weapon:</strong></span><br>
+                        Silver weapons count as magical for the purpose of overcoming resistance and immunity to
+                        nonmagical attacks and damage.</p>
+                    <p><span><strong>Armor:</strong></span><br>
+                        While wearing silver armor you have a +1 bonus to AC against spells and other magical effects.
+                    </p>
+                </div>
+                <div class="gray">
+                    <p style="text-decoration: underline;"><strong>Mithral:</strong></p>
+                    <p>You can coat a single weapon or armor in mithral for 250 gp.</p>
+                    <p><span><strong>Weapon:</strong></span><br>
+                        Mithral weapons weigh half as much and remove the Heavy property.<br>
+                        Mithral is too light to be used for ammunition.</p>
+                    <p><span><strong>Armor:</strong></span><br>
+                        If the armor normally imposes disadvantage on Dexterity (Stealth) checks, the mithral version of
+                        the armor doesn't.</p>
+                </div>
+                <div class="gray">
+                    <p style="text-decoration: underline;"><strong>Adamantine:</strong></p>
+                    <p>You can coat a single weapon, armor, or 10 pieces of ammunition in adamantine for 500 gp.</p>
+                    <p><span><strong>Weapon:</strong></span><br>
+                        Whenever an adamantine weapon or piece of ammunition hits an object (not a creature), the hit is
+                        a critical hit.</p>
+                    <p><span><strong>Armor:</strong></span><br>
+                        While wearing adamatine armor, any critical hit against you becomes a normal hit.<br>
+                        Adamantine is too rigid to be used on Light armors.</p>
+                </div>
+                <p>Silver weapons, mithral armor, and both adamantine weapons and armor are directly from the
+                    <em>Dungeon Master's Guide</em>. I added silver armor and mithral weapons to give players more
+                    options for item upgrades. The silver armor is like the Ring of Protection's +1 AC benefit, but only
+                    for magical effects, to keep in the theme of silver being strong against magic. The mithral weapons
+                    are so small races can wield Heavy weapons, with the weight reduction so the special material can
+                    benefit everyone. There's no mithral ammunition because ammunition weight is already in fractional
+                    ounces, and there's no adamantine Light armor to keep consistency with official source books not
+                    listing any.
+                </p>
+            </details>
+        </article>
+        <br>
+        <hr>
+        <br>
+        <article>
+            <h2>Crafting</h2>
+            <details open>
+                <summary>
+                    <h3 id="craftingItems">Items</h3>
+                </summary>
+                <p>This is a kind of "speed crafting" variation of the crafting rules found in the <em>Player's
+                        Handbook</em> (<cite>PHB p187</cite>) or <em>Xanathar's Guide to Everything</em> (<cite>XGE
+                        p128</cite>), which I came up with to be simpler and to have crafting more accessible to
+                    players. This particular section is intended only for mundane items.</p>
+                <div class="gray">
+                    <p>You can craft any item as long as you have proficiency in the appropriate tools and access to
+                        those tools or their equivalent, as well as <var class="vollkorn">x</var> gp worth of materials
+                        necessary to create the item.</p>
+                    <p>The cost of materials necessary is equal to half the market value of the item (rounded down).</p>
+                    <p>Each hour's worth of work makes 5 gp worth of that item.<br>
+                        Another character can help in crafting, adding 5 extra gp per hour worked per additional person.
+                    </p>
+                </div>
+                <p>With these rules, it would take a single player one hour to make a shortsword worth 10 gp, which
+                    would take one work day using the <em>Player's Handbook</em> rules; and it would take 50 hours
+                    (about 6 work days) for a 500 gp item with these rules, or 100 work days with the <em>Player's
+                        Handbook</em> rules. I feel it's unnecessary to be that restrictive, since players likely
+                    already won't want to spend 6 days crafting a single item rather than adventuring, and 100 days is
+                    effectively telling the players that crafting is never allowed.</p>
+                <p>You can adjust the cost/time amount as you see fit, such as 1 gp per hour, or 5 gp per 2 hours,
+                    or have a minimum time cost, like a minimum of 1 hour regardless of cost. This could also apply to
+                    crafting anything, like magic items.</p>
+                <br>
+            </details>
+            <details open>
+                <summary>
+                    <h3 id="craftingMagicItems">Magic Items</h3>
+                </summary>
+                <p>This is more or less the same template as mundane item crafting, but for magic items that use the
+                    custom magic item homebrew.</p>
+                <div class="gray">
+                    <p>You can craft a magic item as long as you have access to a magical forge or its equivalent, as
+                        well as <var class="vollkorn">x</var> gp worth of materials necessary to create the magic item.
+                    </p>
+                    <p>To add a spell to a magic item, you must cast the spell once during it's crafting. You can also
+                        cast the spell with a spell scroll.</p>
+                    <p>Each hour's worth of work makes 10 gp worth of that magic item.<br>
+                        Another character can help in crafting, adding 10 extra gp per hour worked per additional
+                        person.</p>
+                </div>
+                <div class="gray">
+                    <div class="tableContainer">
+                        <table>
+                            <caption>Upgrade Cost</caption>
+                            <tr>
+                                <th>Type</th>
+                                <th>GP</th>
+                                <th>Hours Worked</th>
+                            </tr>
+                            <tr>
+                                <td>Spells</td>
+                                <td colspan="2"><a href="#craftingSpellScrolls"><em>go to Spell Scrolls</em></a></td>
+                            </tr>
+                            <tr>
+                                <td>+1 Charge</td>
+                                <td>500 gp</td>
+                                <td>50 hrs</td>
+                            </tr>
+                            <tr>
+                                <td>Enhancement</td>
+                                <td>1,000 gp</td>
+                                <td>100 hrs</td>
+                            </tr>
+                            <tr>
+                                <td>Silver</td>
+                                <td>100 gp</td>
+                                <td>10 hrs</td>
+                            </tr>
+                            <tr>
+                                <td>Mithral</td>
+                                <td>250 gp</td>
+                                <td>25 hrs</td>
+                            </tr>
+                            <tr>
+                                <td>Adamantine</td>
+                                <td>500 gp</td>
+                                <td>50 hrs</td>
+                            </tr>
+                        </table>
+                        <table>
+                            <caption>Plus Modifier Cost</caption>
+                            <tr>
+                                <th>Type</th>
+                                <th>GP</th>
+                                <th>Hours Worked</th>
+                            </tr>
+                            <tr>
+                                <td>+1</td>
+                                <td>1,000 gp</td>
+                                <td>100 hrs</td>
+                            </tr>
+                            <tr>
+                                <td>+2</td>
+                                <td>4,000 gp</td>
+                                <td>400 hrs</td>
+                            </tr>
+                            <tr>
+                                <td>+3</td>
+                                <td>10,000 gp</td>
+                                <td>1,000 hrs</td>
+                            </tr>
+                            <tr>
+                                <td>+4</td>
+                                <td>20,000 gp</td>
+                                <td>2,000 hrs</td>
+                            </tr>
+                            <tr>
+                                <td>+5</td>
+                                <td>35,000 gp</td>
+                                <td>3,500 hrs</td>
+                            </tr>
+                        </table>
+                    </div>
+                </div>
+                <p>I made a "magical forge" a requirement over tools and tool proficiencies to create a special object
+                    the players don't inherently have access to and need to interact with to create a magic item. A
+                    magical forge can be an actual magical forge, like the Forge of Spells, but it could also be
+                    something else entirely, like an advanced alien spaceship or a benevolent genie. Pick the "magical
+                    forge" that best fits your campaign.</p>
+                <p>The cost of adding a spell to a magic item is the same cost as crafting a spell scroll.</p>
+                <p>By default, the plus modifiers only go up to +3, but I listed the cost of +4 and +5 modifiers if you
+                    wanted to play with the optional rule of higher plus modifiers.</p>
+                <p>I made the cost of crafting magic items cheaper than mundane items since the overall cost is
+                    significantly higher, and to incentivize players to craft their own unique magic items.</p>
+                <br>
+            </details>
+            <details open>
+                <summary>
+                    <h3 id="craftingSpellScrolls">Spell Scrolls</h3>
+                </summary>
+                <p>This is a variation of the spell scroll crafting rules from <em>Xanathar's Guide to Everything</em>
+                    (<cite>XGE p133</cite>).</p>
+                <div class="gray">
+                    <p>You can craft a spell scroll as long as you know the spell and have the material components
+                        necessary to cast the spell.</p>
+                    <p>The cost of crafting a spell scroll is equal to half the market value of the spell scroll
+                        (rounded down).</p>
+                    <p>Each hour's worth of work makes 10 gp worth of spell scroll.<br>
+                        Crafting spell scrolls is a solitary task; another character cannot help in crafting.</p>
+                    <p>If the scribed spell is a cantrip, the version on the scroll works as if the caster were
+                        1<sup>st</sup> level.</p>
+                </div>
+                <div class="gray">
+                    <div class="tableContainer">
+                        <table>
+                            <caption>Spell Scroll Cost</caption>
+                            <tr>
+                                <th>Level</th>
+                                <th>GP</th>
+                                <th>Hours Worked</th>
+                            </tr>
+                            <tr>
+                                <td>0</td>
+                                <td>50 gp</td>
+                                <td>5 hrs</td>
+                            </tr>
+                            <tr>
+                                <td>1</td>
+                                <td>250 gp</td>
+                                <td>25 hrs</td>
+                            </tr>
+                            <tr>
+                                <td>2</td>
+                                <td>500 gp</td>
+                                <td>50 hrs</td>
+                            </tr>
+                            <tr>
+                                <td>3</td>
+                                <td>1,000 gp</td>
+                                <td>100 hrs</td>
+                            </tr>
+                            <tr>
+                                <td>4</td>
+                                <td>2,000 gp</td>
+                                <td>200 hrs</td>
+                            </tr>
+                        </table>
+                        <table>
+                            <caption>Spell Scroll Cost</caption>
+                            <tr>
+                                <th>Level</th>
+                                <th>GP</th>
+                                <td>Hours Worked</td>
+                            </tr>
+                            <tr>
+                                <td>5</td>
+                                <td>4,000 gp</td>
+                                <td>400 hrs</td>
+                            </tr>
+                            <tr>
+                                <td>6</td>
+                                <td>8,000 gp</td>
+                                <td>800 hrs</td>
+                            </tr>
+                            <tr>
+                                <td>7</td>
+                                <td>16,000 gp</td>
+                                <td>1,600 hrs</td>
+                            </tr>
+                            <tr>
+                                <td>8</td>
+                                <td>32,000 gp</td>
+                                <td>3,200 hrs</td>
+                            </tr>
+                            <tr>
+                                <td>9</td>
+                                <td>64,000 gp</td>
+                                <td>6,400 hrs</td>
+                            </tr>
+                        </table>
+                    </div>
+                </div>
+                <p>There's no Arcana proficiency requirement for these rules, but the DM may choose to require it.</p>
+                <p>The cost on this list is higher at lower levels and lower at higher levels compared to <em>Xanathar's
+                        Guide to Everything</em>, with the numbers doubling at each level. As an option, you can change
+                    the value of the 1<sup>st</sup> level spell scroll cost and double each subsequent number to get the
+                    value of the rest of the spell scrolls, and divide the 1<sup>st</sup> level spell scroll cost by 5
+                    for the cantrip cost, to keep with the formula I used. Alternatively, you can use the costs from
+                    <em>Xanathar's Guide to Everything</em>, and choose whether that also applies to spells in magic
+                    items.
+                </p>
+                <br>
+            </details>
+        </article>
+        <br>
+        <hr>
+        <br>
+        <article>
+            <h2>Spells</h2>
+            <details open>
+                <summary>
+                    <h3 id="spellExpansion">Spell List Expansion</h3>
+                </summary>
+                <p>These spells aren't officially listed under any base class spell list, so I added them to the most
+                    appropriate base class spell lists to give players the option of using these spells.</p>
+                <div class="gray">
+                    <p>All of the <em>Explorer's Guide to Wildemount</em> spells are available as wizard spells, not
+                        just as Chronurgy wizard or Graviturgy wizard spells. This also applies to subclasses that use
+                        wizard spells, such as the Eldritch Knight fighter or the Arcana Domain cleric.</p>
+                    <p>Encode Thoughts (<cite>GGR p47</cite>) is available for all spellcaster classes.</p>
+                    <p>Frost Fingers (<cite>IDRotF p318</cite>) is available for wizards and sorcerers, the same as
+                        Burning Hands.</p>
+                </div>
+            </details>
+        </article>
+        <br>
+        <hr>
+        <br>
+        <div class="info center"><small>"This content is unofficial Fan Content permitted under the <a
+                    href="https://company.wizards.com/en/legal/fancontentpolicy" target="_blank">Fan Content Policy</a>.
+                Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast.
+                &copy; Wizards of the Coast LLC."</small></div>
+        <hr class="invis">
+    </main>
+
+    <footer>
+        <span>
+            <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="license"
+                title="CC BY-NC-SA 4.0">CC BY-NC-SA</a> (ɔ) 2024 - <span id="year"></span>
+            A. R. Thiele. Some rights reserved.
+        </span>
+    </footer>
+
+    <script src="jquery-1.11.0.min.js"></script>
+    <script src="script.js"></script>
+    <script src="/nav.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab 2-A | A. R. Thiele</title>
+    <link rel="icon" href="../images/favicon.ico" type="image/x-icon">
+    <link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+
+    <header>
+        <div id="spacer"></div>
+        <div id="banner">
+            <h1>A.R.Thiele</h1>
+        </div>
+        <nav id="navbar">
+            <ul id="menu">
+                <li><a href="../index.html">Home</a></li>
+                <li>
+                    <a>Artwork</a>
+                    <ul>
+                        <li><a href="../photoshop.html">Photoshop</a></li>
+                        <li><a href="../gimp.html">GIMP</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a>Extras</a>
+                    <ul>
+                        <li><a href="../videos.html">Videos</a></li>
+                        <li><a href="../dnd.html">Dungeons & Dragons</a></li>
+                        <li><a href="../attribution.html">Attribution</a></li>
+                    </ul>
+                </li>
+                <li class="float-right"><input type="button" id="dark-button" value="Light Mode"
+                        onclick="darkMode(), change()"></input>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="center">
+            <h2>Lab 2-A</h2>
+            <img style="max-width: 85vw; max-height: 85vh; cursor: pointer;" src="../images/photoshop/lab2a.jpg"
+                alt="trekking 4 1 1 magazine, hiker silhouette" id="imageChange" onclick="changeImage()">
+            <br><span class="gray"><small>Click the image to see a before and after.</small></span>
+        </div>
+        <article>
+            <h3><em>Trekking 411</em></h3>
+            <h4>Layer Styles</h4>
+            <p>The assignment for this lab was to use the Text Tool and layer Blending Options to create a magazine
+                cover. The specific requirements for this lab were to apply a gradient or pattern, and apply at least
+                three layer styles.</p>
+            <p>I chose this image of a silhouetted hiker because there was a lot of open, uncluttered space at the top
+                for text, and it was easy to read the silhouette was a hiker with a hiking pole and a backpack.</p>
+            <p>I chose yellow to orange for the gradient to represent a setting sun and to be somewhat reminiscent of
+                the yellow in <em>National Geographic</em> magazine. I did a black border around the text to make it
+                clearer to read on the lighter background, similar to how modern subtitles in TV shows are done. The
+                white text border was to further separate the colored text with the black border. If it were specified
+                as a requirement, I would also have added a border frame, like <em>National Geographic</em>'s yellow
+                frame, as well as an issue number, cover lines, etc.
+            </p>
+            <p>I went with "Trekking" in my title because I already had <a href="lab2b.html">Lab 2-B</a> finished and
+                decided to stick with a loose theme, and "411" like dialing 4-1-1 for information; so "Trekking 411"
+                would contain information about hiking.</p>
+        </article>
+        <article>
+            <details>
+                <summary>
+                    Detailed Steps
+                </summary>
+                <ol>
+                    <li>Open the original image file.</li>
+                    <li>In the top bar: Image > Image Size</li>
+                    <li>Keep Width/Height locked. Change units to pixels. Change Height to 800 px.</li>
+                    <li>Press T for the Text Tool. Click and drag over the top of the image and type <em>Trekking
+                            411</em>.</li>
+                    <li>In the small box, change the font to "Gill Sans MT Ext Condensed Bold" and size to 150 pt.</li>
+                    <li>Press V for the Move Tool and move the text layer to center it (vertical purple line).</li>
+                    <li>Right click on the text layer in the layers window. Click Blending Options.</li>
+                    <li>On the left, click Gradient Overlay.</li>
+                    <li>Click the Gradient color box, select Oranges, select Orange_05. Click OK.</li>
+                    <li>Check the Reverse box. Scale to 110%.</li>
+                    <li>On the left, click Stroke.</li>
+                    <li>Change the Size to 2 px and Position to Outside. Change the Fill Color to white.</li>
+                    <li>On the left, click the plus sign next to Stroke to add another Stroke style.</li>
+                    <li>Change the size to 5 px and Position to Outside. Change the Fill Color to black.</li>
+                    <li>On the left, click Drop Shadow.</li>
+                    <li>Change the Opacity to 50% and Angle to 45&deg;.</li>
+                    <li>In the top right, click OK to commit the 4 styles.</li>
+                    <li>Shift+Ctrl+S to Save As a Photoshop file (.psd).</li>
+                    <li>In the top bar: File > Export > Export As</li>
+                    <li>Change the format to JPG. Click Export.</li>
+                </ol>
+            </details>
+        </article>
+        <hr class="invis">
+        <div class="center">
+            <h5>&mdash; Gallery &mdash;</h5>
+        </div>
+        <div class="gallery">
+            <div>
+                <a href="lab1a.html"><img src="../images/photoshop/lab1a_s.jpg" alt="cattle grazing" loading="lazy"></a>
+            </div>
+            <div>
+                <a href="lab1b.html"><img src="../images/photoshop/lab1b_s.jpg" alt="waning moon" loading="lazy"></a>
+            </div>
+            <div>
+                <a><img class="selected" style="object-position: top;" src="../images/photoshop/lab2a_s.jpg"
+                        alt="trekking 4 1 1 magazine, hiker silhouette" loading="lazy"></a>
+            </div>
+            <div>
+                <a href="lab2b.html"><img src="../images/photoshop/lab2b_s.jpg"
+                        alt="Leonard Nimoy vulcan salute, translucent over space" loading="lazy"></a>
+            </div>
+            <div>
+                <a href="lab3a.html"><img src="../images/photoshop/lab3a_s.jpg"
+                        alt="scientists in protective coveralls, inspecting telescope apparatus" loading="lazy"></a>
+            </div>
+            <div>
+                <a href="lab3b.html"><img src="../images/photoshop/lab3b_s.jpg" alt="log cabin" loading="lazy"></a>
+            </div>
+            <div>
+                <a href="lab4a.html"><img src="../images/photoshop/lab4a_s.jpg"
+                        alt="cat sitting on ledge, earth from space in background" loading="lazy"></a>
+            </div>
+            <div>
+                <a href="lab4b.html"><img src="../images/photoshop/lab4b_s.jpg"
+                        alt="Roosevelt arch gateway, earth from space inside gateway" loading="lazy"></a>
+            </div>
+            <div>
+                <a href="lab5a.html"><img src="../images/photoshop/lab5a_s.jpg"
+                        alt="space pirate queen Emeraldas movie poster, pirate woman in space" loading="lazy"></a>
+            </div>
+        </div>
+        <hr class="invis">
+    </main>
+    
+    <footer>
+        <span>
+            <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="license"
+                title="CC BY-NC-SA 4.0">CC BY-NC-SA</a> (ɔ) 2024 - <span id="year"></span>
+            A. R. Thiele. Some rights reserved.
+        </span>
+    </footer>
+
+    <script src="../jquery-1.11.0.min.js"></script>
+    <script src="../script.js"></script>
+    <script src="/nav.js"></script>
+    <script>
+        function changeImage() {
+            var img = document.getElementById("imageChange");
+            if (img.src.includes("lab2a-original.jpg")) {
+                img.src = "../images/photoshop/lab2a.jpg";
+            }
+            else {
+                img.src = "../images/photoshop/lab2a-original.jpg";
+            }
+        }
+    </script>
+</body>
+
+</html>
